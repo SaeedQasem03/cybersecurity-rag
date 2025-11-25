@@ -1,0 +1,19 @@
+# Ignore virtual environment
+venv/
+
+# Ignore machine-generated RAG files
+*.faiss
+*.npy
+metadata.json
+
+# Ignore local datasets
+data/*.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore dev folders
+.vscode/
+.history/
+.gradio/
